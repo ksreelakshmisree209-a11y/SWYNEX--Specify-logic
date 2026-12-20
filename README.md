@@ -1,45 +1,29 @@
+# Verilog Full Adder Design
 
-VLSI Design Internship Project
+## Project Description
+This project implements a 1-bit Full Adder using Verilog HDL.
 
-Project Overview
+## Inputs
+- A
+- B
+- Cin
 
-This repository contains the work and learning outcomes completed as part of the VLSI Design Internship at SWYNEX Technologies.
+## Outputs
+- Sum
+- Carry
 
-Objective
+## Design
+The Full Adder is designed using XOR, AND and OR logic gates.
 
-To understand the fundamentals of VLSI design, digital circuit design, logic implementation, and hardware description languages.
+## Testbench
+A Verilog testbench is created to verify all 8 possible input combinations.
 
-Topics Covered
-
-- Introduction to VLSI Design
-- Digital Logic Design
-- Combinational and Sequential Circuits
-- Verilog HDL Fundamentals
-- RTL Design Concepts
-- Simulation and Verification
-- Basic Semiconductor Design Concepts
-
-Tools and Technologies
-
+## Tools
 - Verilog HDL
-- Digital Logic Design
-- VLSI Design Concepts
-- RTL Simulation Tools
+- GitHub
+- EDA Playground (for simulation)
 
-Learning Outcomes
-
-- Understanding VLSI design flow.
-- Learning digital circuit implementation.
-- Understanding Verilog HDL coding.
-- Developing knowledge of RTL design and simulation.
-
-Internship
-
-Organization: SWYNEX Technologies
-Domain: VLSI Design
-Project Type: Internship Documentation
-
-Conclusion
-
-This internship helped develop fundamental knowledge of VLSI design, digital electronics, and hardware description languages.# SWYNEX--Specify-logic
-Specify logic - VLSI design internship project
+## Applications
+- Arithmetic Logic Units
+- Digital Processors
+- Binary Addition Circuits
