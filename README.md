@@ -22,6 +22,9 @@ A Verilog testbench is created to verify all 8 possible input combinations.
 - Verilog HDL
 - GitHub
 - EDA Playground (for simulation)
+## Project Status
+Successfully completed the Full Adder VLSI Design project.
+This repository contains the Verilog design and testbench files.
 
 ## Applications
 - Arithmetic Logic Units
