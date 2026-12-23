@@ -30,3 +30,21 @@ This repository contains the Verilog design and testbench files.
 - Arithmetic Logic Units
 - Digital Processors
 - Binary Addition Circuits
+- ## Project Description
+This project implements a 1-bit Full Adder using Verilog HDL.
+
+## Inputs
+- A
+- B
+- Cin
+
+## Outputs
+- Sum
+- Carry
+
+## Tools Used
+- Verilog HDL
+- GitHub
+
+## Author
+K. Sreelakshmi
