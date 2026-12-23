@@ -6,4 +6,4 @@ module full_adder(
 assign Sum = A ^ B ^ Cin;
 assign Carry = (A & B) | (B & Cin) | (A & Cin);
 
-endmodule
+endmodule// Full Adder design verified
